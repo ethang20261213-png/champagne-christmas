@@ -1,0 +1,10 @@
+{
+  "name": "champagne-christmas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "基于 Three.js 与自定义 GLSL 着色器的 3D 香槟粉金粒子圣诞树",
+  "scripts": {
+    "build:single": "node scripts/build-singlefile.mjs"
+  },
+  "license": "MIT"
+}
